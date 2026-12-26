@@ -4,7 +4,7 @@
 
 [English](README.md) | [简体中文](README_zh.md)
 
-[![CI](https://github.com/Sun-rise-dev/skill-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Sun-rise-dev/skill-guard/actions/workflows/ci.yml)
+[![CI](https://github.com/sunny-sec/skill-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/sunny-sec/skill-guard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-green.svg)](https://nodejs.org/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
@@ -29,20 +29,20 @@ Recent supply-chain incidents have shown that a single `SKILL.md` can:
 Scan your current repository:
 
 ```bash
-npx github:Sun-rise-dev/skill-guard .
+npx github:sunny-sec/skill-guard .
 ```
 
 Audit all global skills and MCP configs installed on your machine (`~/.agents`, `~/.claude`, `~/.cursor`, `~/.codex`, `~/.gemini`):
 
 ```bash
-npx github:Sun-rise-dev/skill-guard --global
+npx github:sunny-sec/skill-guard --global
 ```
 
 Try it immediately on the built-in demo fixtures:
 
 ```bash
-npx github:Sun-rise-dev/skill-guard ./examples/risky-skill
-npx github:Sun-rise-dev/skill-guard ./examples/safe-skill
+npx github:sunny-sec/skill-guard ./examples/risky-skill
+npx github:sunny-sec/skill-guard ./examples/safe-skill
 ```
 
 ---
@@ -144,7 +144,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Sun-rise-dev/skill-guard@main
+      - uses: sunny-sec/skill-guard@main
         with:
           path: '.'
           fail-on: 'high'
@@ -154,7 +154,7 @@ jobs:
 Or run directly via `npx`:
 
 ```yaml
-      - run: npx --yes github:Sun-rise-dev/skill-guard . --fail-on high --format github
+      - run: npx --yes github:sunny-sec/skill-guard . --fail-on high --format github
 ```
 
 ---
